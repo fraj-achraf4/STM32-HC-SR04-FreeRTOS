@@ -1,0 +1,13 @@
+# Fichiers de compilation de STM32CubeIDE
+Debug/
+Release/
+
+# Fichiers générés par l'IDE
+.settings/
+.mxproject
+*.launch
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
